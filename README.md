@@ -1,6 +1,6 @@
 # 550S闻声 用户手册
 ### win版安装下载链接
-- [https://gitee.com/twell/550s-wensheng-release/archive/refs/tags/v1.6.0.zip](https://gitee.com/twell/550s-wensheng-release/archive/refs/tags/v1.6.0.zip)
+- [https://www.alipan.com/s/qUCxnGYRnoD](https://www.alipan.com/s/qUCxnGYRnoD)
 
 > 量子计算机550S，闻声而知意
 
